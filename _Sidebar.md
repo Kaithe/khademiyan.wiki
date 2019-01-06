@@ -1,1 +1,1 @@
-File:Rotating earth (Very small).gif
+[[File:Rotating earth (Very small).gif]]
